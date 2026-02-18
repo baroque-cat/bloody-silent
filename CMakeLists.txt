@@ -17,6 +17,7 @@ include_directories(${LIBUSB_INCLUDE_DIRS})
 set(SOURCES
     main.cpp
     SimpleMouse.cpp
+    LibUsbDriver.cpp
 )
 
 # Create executable

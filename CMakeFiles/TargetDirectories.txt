@@ -1,0 +1,3 @@
+/home/openuser/a4tech_bloody_p85_driver/silent/CMakeFiles/bloody-silent.dir
+/home/openuser/a4tech_bloody_p85_driver/silent/CMakeFiles/edit_cache.dir
+/home/openuser/a4tech_bloody_p85_driver/silent/CMakeFiles/rebuild_cache.dir
