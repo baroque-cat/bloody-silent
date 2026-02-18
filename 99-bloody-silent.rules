@@ -1,0 +1,4 @@
+# Udev rule for A4Tech Bloody mouse backlight control
+# Automatically disable RGB backlight when mouse is connected
+
+SUBSYSTEM=="usb", ATTR{idVendor}=="09da", ATTR{idProduct}=="fa80", RUN+="/usr/local/bin/bloody-silent"

@@ -1,8 +1,0 @@
-/home/openuser/a4tech_bloody_p85_driver/silent/CMakeFiles/bloody-silent.dir
-/home/openuser/a4tech_bloody_p85_driver/silent/CMakeFiles/test.dir
-/home/openuser/a4tech_bloody_p85_driver/silent/CMakeFiles/edit_cache.dir
-/home/openuser/a4tech_bloody_p85_driver/silent/CMakeFiles/rebuild_cache.dir
-/home/openuser/a4tech_bloody_p85_driver/silent/tests/CMakeFiles/simplemouse_tests.dir
-/home/openuser/a4tech_bloody_p85_driver/silent/tests/CMakeFiles/test.dir
-/home/openuser/a4tech_bloody_p85_driver/silent/tests/CMakeFiles/edit_cache.dir
-/home/openuser/a4tech_bloody_p85_driver/silent/tests/CMakeFiles/rebuild_cache.dir
