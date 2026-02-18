@@ -34,3 +34,9 @@ target_sources(simplemouse_tests PRIVATE ../SimpleMouse.cpp)
 
 # Add test
 add_test(NAME simplemouse_tests COMMAND simplemouse_tests)
+
+# Sanitizers support for tests
+if(SANITIZE)
+    target_compile_options(simplemouse_tests PRIVATE -fsanitize=address,undefined -fno-omit-frame-pointer -g)
+    target_link_options(simplemouse_tests PRIVATE -fsanitize=address,undefined)
+endif()

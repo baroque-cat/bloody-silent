@@ -32,5 +32,14 @@ target_link_libraries(bloody-silent ${LIBUSB_LIBRARIES})
 # Set compile flags
 target_compile_options(bloody-silent PRIVATE ${LIBUSB_CFLAGS_OTHER})
 
+# Sanitizers support (AddressSanitizer and LeakSanitizer)
+# Enable with: cmake -DSANITIZE=ON .
+option(SANITIZE "Enable AddressSanitizer and LeakSanitizer" OFF)
+if(SANITIZE)
+    message(STATUS "Sanitizers enabled")
+    target_compile_options(bloody-silent PRIVATE -fsanitize=address,undefined -fno-omit-frame-pointer -g)
+    target_link_options(bloody-silent PRIVATE -fsanitize=address,undefined)
+endif()
+
 # Add tests subdirectory
 add_subdirectory(tests)
