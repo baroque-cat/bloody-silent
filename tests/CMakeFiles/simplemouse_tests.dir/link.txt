@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/simplemouse_tests.dir/link.d CMakeFiles/simplemouse_tests.dir/test_simplemouse.cpp.o CMakeFiles/simplemouse_tests.dir/__/SimpleMouse.cpp.o -o simplemouse_tests  /usr/lib/libgtest_main.so.1.17.0 /usr/lib/libgtest.so.1.17.0

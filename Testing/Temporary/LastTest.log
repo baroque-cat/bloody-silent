@@ -1,0 +1,43 @@
+Start testing: Feb 19 00:18 MSK
+----------------------------------------------------------
+1/1 Testing: simplemouse_tests
+1/1 Test: simplemouse_tests
+Command: "/home/openuser/a4tech_bloody_p85_driver/silent/tests/simplemouse_tests"
+Directory: /home/openuser/a4tech_bloody_p85_driver/silent/tests
+"simplemouse_tests" start time: Feb 19 00:18 MSK
+Output:
+----------------------------------------------------------
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from SimpleMouseTest
+[ RUN      ] SimpleMouseTest.detectProtocol_72BytesSuccess
+[       OK ] SimpleMouseTest.detectProtocol_72BytesSuccess (0 ms)
+[ RUN      ] SimpleMouseTest.detectProtocol_64BytesFallback
+[       OK ] SimpleMouseTest.detectProtocol_64BytesFallback (0 ms)
+[ RUN      ] SimpleMouseTest.disableBacklight_CreatesCorrectCommand
+[       OK ] SimpleMouseTest.disableBacklight_CreatesCorrectCommand (0 ms)
+[ RUN      ] SimpleMouseTest.detectProtocol_BothFailures
+Failed to detect protocol - both 72 and 64 byte attempts failed
+[       OK ] SimpleMouseTest.detectProtocol_BothFailures (0 ms)
+[ RUN      ] SimpleMouseTest.detectProtocol_DeviceNotOpened
+No device opened
+[       OK ] SimpleMouseTest.detectProtocol_DeviceNotOpened (0 ms)
+[ RUN      ] SimpleMouseTest.disableBacklight_DeviceNotOpened
+No device opened
+[       OK ] SimpleMouseTest.disableBacklight_DeviceNotOpened (0 ms)
+[ RUN      ] SimpleMouseTest.disableBacklight_With64ByteProtocol
+[       OK ] SimpleMouseTest.disableBacklight_With64ByteProtocol (0 ms)
+[----------] 7 tests from SimpleMouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 7 tests.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"simplemouse_tests" end time: Feb 19 00:18 MSK
+"simplemouse_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Feb 19 00:18 MSK

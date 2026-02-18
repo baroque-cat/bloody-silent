@@ -65,6 +65,16 @@ CMAKE_BINARY_DIR = /home/openuser/a4tech_bloody_p85_driver/silent
 #=============================================================================
 # Targets provided globally by CMake.
 
+# Special rule for the target test
+test:
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running tests..."
+	/usr/bin/ctest $(ARGS)
+.PHONY : test
+
+# Special rule for the target test
+test/fast: test
+.PHONY : test/fast
+
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake cache editor..."
@@ -128,6 +138,19 @@ bloody-silent: cmake_check_build_system
 bloody-silent/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/bloody-silent.dir/build.make CMakeFiles/bloody-silent.dir/build
 .PHONY : bloody-silent/fast
+
+#=============================================================================
+# Target rules for targets named simplemouse_tests
+
+# Build rule for target.
+simplemouse_tests: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simplemouse_tests
+.PHONY : simplemouse_tests
+
+# fast build rule for target.
+simplemouse_tests/fast:
+	$(MAKE) $(MAKESILENT) -f tests/CMakeFiles/simplemouse_tests.dir/build.make tests/CMakeFiles/simplemouse_tests.dir/build
+.PHONY : simplemouse_tests/fast
 
 LibUsbDriver.o: LibUsbDriver.cpp.o
 .PHONY : LibUsbDriver.o
@@ -209,7 +232,9 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... test"
 	@echo "... bloody-silent"
+	@echo "... simplemouse_tests"
 	@echo "... LibUsbDriver.o"
 	@echo "... LibUsbDriver.i"
 	@echo "... LibUsbDriver.s"

@@ -2,6 +2,9 @@
 cmake_minimum_required(VERSION 3.10)
 project(bloody-silent)
 
+# Enable testing
+enable_testing()
+
 # Set C++ standard
 set(CMAKE_CXX_STANDARD 11)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -28,3 +31,6 @@ target_link_libraries(bloody-silent ${LIBUSB_LIBRARIES})
 
 # Set compile flags
 target_compile_options(bloody-silent PRIVATE ${LIBUSB_CFLAGS_OTHER})
+
+# Add tests subdirectory
+add_subdirectory(tests)
